@@ -1,6 +1,5 @@
-
 import { useState } from "react";
-import type { DragEvent } from "react";
+import type { DragEvent } from 'react';
 
 import type { Task, Column, ColumnId } from "./types/task";
 
